@@ -1,0 +1,39 @@
+footer{
+    background-color: var(--colorBleuNuit);
+    color: var(--colorGris);
+}
+.footer__infos{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    border: 2px solid green;
+}
+.footer__infos .footer__copyright{
+    border: 2px solid red;    
+}
+
+.footer__infos p{
+    font-size: 1rem;
+}
+
+.footer__reseaux{
+    
+}
+
+.footer__reseaux ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border: 2px solid red;
+}
+
+.footer__reseaux ul li a{
+    color: var(--colorGris);
+    font-size: 1.8rem;
+    
+}
+
+.footer__reseaux .fa-facebook-f{
+    font-size: 1.6rem;
+}
