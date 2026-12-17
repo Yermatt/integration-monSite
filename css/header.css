@@ -1,0 +1,31 @@
+#logo img{
+    font-family: var(--fontLogo);
+    height: auto;
+    width: 80px;
+    display: block;
+}
+
+#logo a{
+    color: var(--colorBleuClair);
+    display: flex;
+}
+
+#logo, #menu-burger{
+    padding: 0px 8px 0 8px;
+}
+
+.menuNav{
+    min-height: 110px;
+    background-color: var(--colorBleuNuit);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav button {
+    min-width: 4rem;
+    border: none;
+    background-color: inherit;
+    cursor: pointer;
+    color: var(--colorGris);
+}

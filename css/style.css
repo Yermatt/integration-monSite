@@ -1,0 +1,44 @@
+@import url("header.css");
+
+:root{
+    --fontLogo: 'Audiowide';
+    --fontTitresMenu: 'Space Grotesk';
+    --fontTextes: 'Work Sans';
+    --colorBleuClair: #51D1FF;
+    --colorBleuNuit: #2B2D42;
+    --colorGris: #EDF2F4;
+    --colorBlueNightPlus1: #414465;
+    --colorBlueNightPlus4: #9DA2D2;
+    --colorBlueNightPlus6: #E9EBF9;
+
+    --titreFontSize: 3rem;
+    --textFontSize: 1.5rem;
+    --ctaFontSize: 2.5rem;
+    --footerh2: 1.5rem;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--colorGris);
+    max-width: 1440px;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style-type: none; /* Pas de puces */
+}
+
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 8px;
+}
